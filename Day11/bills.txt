@@ -1,0 +1,4 @@
+Billid:101customer:John
+laptopx1=$800
+mousex2=$40
+____________
